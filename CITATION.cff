@@ -1,0 +1,50 @@
+# Citation File Format 1.2.0  --  https://citation-file-format.github.io/
+#
+# Notes
+# * At the top level CFF only allows `type: software` or `type: dataset`, so the
+#   work's real type (`report`) is declared in `preferred-citation` below.
+# * No DOI exists yet. The `doi` fields are intentionally commented out; do NOT
+#   invent one. Uncomment after the DOI is minted (TODO: pending release).
+cff-version: 1.2.0
+message: >-
+  If you refer to this work, please cite it using the metadata in this file and
+  credit Mohammad AbuElyan and MAE Academy. Reuse of any material requires
+  prior written permission (see LICENSE).
+title: "The MAE Two-Hand Rule — A Kinesthetic Mental Model for Denavit–Hartenberg Parameters"
+authors:
+  - family-names: "AbuElyan"
+    given-names: "Mohammad"
+    affiliation: "MAE Academy"
+date-released: 2026-12-04
+abstract: >-
+  A technical report and educational whitepaper presenting the MAE Two-Hand
+  Rule, a kinesthetic mnemonic for the four Denavit–Hartenberg parameters of a
+  joint in the Modified (Craig) convention: the left hand (index finger on the
+  common normal x_{i-1}) carries alpha_{i-1} and a_{i-1}; the right hand (thumb
+  on the joint axis z_i) carries theta_i and d_i. The rule is a pedagogical aid
+  that organizes the link transform A_i = Rot(x,alpha_{i-1}) Trans(x,a_{i-1})
+  Rot(z,theta_i) Trans(z,d_i); it does not replace homogeneous transformation
+  matrices and claims no new mathematical result. Sign conventions, an exact
+  Standard/Modified conversion and four worked examples with numerical
+  verification are included.
+keywords:
+  - Denavit-Hartenberg
+  - robot kinematics
+  - modified DH convention
+  - mnemonic
+  - robotics education
+repository-code: "https://github.com/mae-academy/mae-two-hand-rule"
+# doi: "TODO-pending-release"   # <- replace with the real DOI string (e.g. 10.xxxx/...) once minted
+preferred-citation:
+  type: report
+  title: "The MAE Two-Hand Rule — A Kinesthetic Mental Model for Denavit–Hartenberg Parameters"
+  authors:
+    - family-names: "AbuElyan"
+      given-names: "Mohammad"
+      affiliation: "MAE Academy"
+  institution:
+    name: "MAE Academy"
+  year: 2026
+  month: 12
+  notes: "Technical report and educational whitepaper, 4 December 2026. DOI pending release."
+  # doi: "TODO-pending-release"
