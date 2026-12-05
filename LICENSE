@@ -1,0 +1,56 @@
+Copyright (c) 2026 Mohammad AbuElyan, MAE Academy. ALL RIGHTS RESERVED.
+
+Work:  "The MAE Two-Hand Rule -- A Kinesthetic Mental Model for
+        Denavit-Hartenberg Parameters" and all materials in this repository.
+Owner: Mohammad AbuElyan (author), on behalf of MAE Academy.
+
+1. OWNERSHIP
+   All text, diagrams, figures, tables, equations as presented, code, scripts,
+   names, the "MAE Two-Hand Rule" designation, and other materials in this
+   repository (together, the "Materials") are the original work of
+   Mohammad AbuElyan / MAE Academy, except for third-party material described
+   in section 5.
+
+2. NO PERMISSION GRANTED
+   No license, express or implied, is granted. No part of the Materials may be
+   copied, reproduced, modified, adapted, translated, redistributed, published,
+   posted, incorporated into other works, or otherwise used -- whether for
+   commercial or non-commercial purposes, including teaching, courses, videos,
+   publications, software and AI/ML training data sets -- without the PRIOR
+   WRITTEN PERMISSION of Mohammad AbuElyan.
+
+3. ATTRIBUTION
+   Any reference to, or discussion of, the Materials that is permitted by law
+   or authorized in writing must explicitly attribute Mohammad AbuElyan and
+   the MAE Two-Hand Rule (and, where practicable, MAE Academy). Suggested
+   credit line:
+
+     "The MAE Two-Hand Rule, by Mohammad AbuElyan (MAE Academy)."
+
+4. PERMISSION REQUESTS
+   TODO: add the official contact channel for written permission requests
+   before public release.
+
+5. THIRD-PARTY MATERIAL
+   Works cited in the Materials (for example the Denavit-Hartenberg notation
+   and the textbooks listed in the report's references) and any third-party
+   illustration remain the property of their respective owners and are NOT
+   covered by this notice. The author claims no ownership of the underlying
+   standard DH formulas; the claim is limited to the author's own expression,
+   presentation and the mnemonic as described in the report.
+
+6. PLATFORM NOTICE
+   If this repository is hosted publicly on GitHub, GitHub's Terms of Service
+   allow other users to view and fork it on that platform. That platform
+   permission grants no right beyond it.
+
+7. STATUTORY RIGHTS
+   Nothing in this notice limits any right that applicable law grants
+   independently of a license (for example limited quotation with proper
+   attribution).
+
+8. NO WARRANTY
+   THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. THEY ARE AN EDUCATIONAL AID, NOT A SUBSTITUTE FOR THE FORMAL
+   HOMOGENEOUS TRANSFORMATION MATRICES, AND NOT ENGINEERING ADVICE. THE AUTHOR
+   IS NOT LIABLE FOR ANY CLAIM OR DAMAGE ARISING FROM THEIR USE.
